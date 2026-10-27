@@ -1,7 +1,7 @@
 import {patterns,patternSVG} from './patterns.js';
 import {pair,bilingualize} from './bilingual.js';
 import {topics} from './study.js?v=20261022-r4';
-import {mountPostcards} from './postcards.js?v=20261022-r4';
+import {mountPostcards} from './postcards.js?v=20261027-design';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 bilingualize();
 let selected=4,exhibit=null,moving=false,exploded=false,wire=false;
